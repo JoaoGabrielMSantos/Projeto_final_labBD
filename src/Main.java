@@ -16,7 +16,6 @@ public class Main {
             System.out.println("Banco de dados verificado e conectado com sucesso.");
         } catch (Exception e) {
             System.err.println("Erro crítico ao inicializar banco de dados: " + e.getMessage());
-            e.printStackTrace();
         }
 
         SwingUtilities.invokeLater(() -> {
